@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn Telugu: the basics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <span class="brand">Telugu</span>
+  <button class="hdr-btn" id="hiToggle" data-act="toggleHindi" aria-pressed="true">Hindi: on</button>
+</header>
+<div id="banner" class="banner" hidden></div>
+<main id="app"></main>
+<nav class="bottom" aria-label="Main">
+  <button data-act="home" data-nav="home"><span>🏠</span>Learn</button>
+  <button data-act="bridge" data-nav="bridge"><span>🔗</span>Hindi bridge</button>
+  <button data-act="sentences" data-nav="sentences"><span>🧩</span>Sentences</button>
+</nav>
+<script src="data.js"></script>
+<script src="hindi.js"></script>
+<script src="extra.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
